@@ -7,5 +7,7 @@ on:
 jobs:
   build:
     uses: cto-af/workflows/.github/workflows/node-ci.yml@main
+    with:
+      platforms: '["macos-latest"]'
     secrets:
       CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
