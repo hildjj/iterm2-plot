@@ -1,6 +1,6 @@
 {
   "name": "iterm2-plot",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "decription": "",
   "main": "lib/index.js",
   "files": [
