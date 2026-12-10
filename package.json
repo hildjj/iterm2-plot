@@ -25,32 +25,33 @@
   "scripts": {
     "clean": "rm -rf coverage docs lib",
     "lint": "eslint .",
-    "pretest": "tsup --sourcemap inline --no-minify --no-dts",
+    "pretest": "tsc --inlineSourceMap",
     "test": "c8 node --test",
-    "posttest": "tsup --silent",
+    "posttest": "tsc",
     "docs": "typedoc",
-    "ts": "tsup",
+    "ts": "tsc",
     "build": "npm run test && npm run lint && npm run docs && npm pack --dry-run"
   },
   "dependencies": {
-    "commander": "14.0.3",
+    "commander": "15.1.0",
     "gnuplot-wasm": "0.1.0",
     "iterm2-size": "1.0.2",
     "term-img": "7.1.0"
   },
   "devDependencies": {
-    "@cto.af/eslint-config": "6.2.5",
-    "@eslint/markdown": "7.5.1",
-    "@types/node": "25.3.5",
-    "eslint": "10.0.3",
-    "eslint-plugin-jsdoc": "62.7.1",
-    "superc8": "12.2.4",
-    "tsup": "8.5.1",
-    "typedoc": "0.28.17",
-    "typescript": "5.9.3",
-    "typescript-eslint": "8.56.1"
+    "@cto.af/eslint-config": "7.0.6",
+    "@cto.af/ncurc": "^0.0.3",
+    "@eslint/markdown": "9.0.0",
+    "@types/node": "26.6.11",
+    "@typescript/native": "npm:typescript@^7.0.2",
+    "eslint": "10.16.0",
+    "eslint-plugin-jsdoc": "65.7.5",
+    "superc8": "12.7.0",
+    "typedoc": "0.28.20",
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "8.75.0"
   },
-  "packageManager": "pnpm@10.30.3",
+  "packageManager": "pnpm@12.28.0",
   "engines": {
     "node": ">=20"
   }
