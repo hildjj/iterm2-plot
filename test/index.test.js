@@ -1,6 +1,6 @@
 import {after, test} from 'node:test';
 import {mkdtemp, readFile, rm} from 'node:fs/promises';
-import assert from 'node:assert';
+import assert from 'node:assert/strict';
 import {fileURLToPath} from 'node:url';
 import {join} from 'node:path';
 import {plot} from '../lib/index.js';
